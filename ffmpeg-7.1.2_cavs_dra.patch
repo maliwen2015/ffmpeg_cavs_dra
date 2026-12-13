@@ -14869,7 +14869,7 @@ diff -Naur ./ffmpeg-7.1.2/libavcodec/libcavs.c ./ffmpeg-7.1.2_cavs_dra/libavcode
 +	uint16_t s1, t1; /*unsigned int*/
 +	uint16_t value_s, value_t; /*unsigned int*/
 +    uint8_t buffer;
-+	char bits_to_go;
++	int8_t bits_to_go;
 +    int		dec_bypass;
 +
 +    cavs_bitstream bs;
